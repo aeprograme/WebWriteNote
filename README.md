@@ -1,8 +1,18 @@
-# WebWriteNote
+<p align="center">
+  <img src="public/favicon.svg" alt="WebWriteNote icon" width="96">
+</p>
 
-A Notepad++-style text and code editor that runs entirely in the browser. Open files from disk, edit them in tabs with full syntax highlighting, and download them back — no account, no server, and your files never leave your machine.
+<h1 align="center">WebWriteNote</h1>
+
+<p align="center">
+  A Notepad++-style text and code editor that runs entirely in the browser. Open files from disk, edit them in tabs with full syntax highlighting, and download them back — no account, no server, and your files never leave your machine.
+</p>
 
 WebWriteNote is an independent project and is not affiliated with Notepad++ or Microsoft.
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="WebWriteNote screenshot" width="900">
+</p>
 
 ## Features
 
